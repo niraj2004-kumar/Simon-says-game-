@@ -1,0 +1,47 @@
+*{
+    text-align:center;
+}
+.kid{
+    height:200px;
+    width:200px;
+    border:3px solid black;
+    margin:10px;
+    border-radius:10px;
+}
+
+#parent{
+    display:grid;
+    grid-template-columns: 200px 200px;
+    column-gap:20px;
+     justify-content: center;
+align-content: center; 
+  
+    
+}
+
+
+#pink{
+background-color:#E89CA3
+}
+
+#sky{
+    background-color:#ADD8E6
+}
+
+#orange{
+    background-color:orange;
+}
+
+#blue{
+        background-color:#4682B4
+}
+
+.kid.flash {
+  background-color: white !important; 
+  box-shadow: 0 0 20px rgba(255,255,255,0.9);
+}
+
+.userflash{
+    background-color:green;
+}
+
